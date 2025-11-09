@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  tasmota-ui:
+    build: .
+    ports:
+      - "80:80"
+
+
+
